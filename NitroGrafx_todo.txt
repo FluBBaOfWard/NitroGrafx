@@ -3,8 +3,8 @@ NitroGrafx To Do:
 -----------------
 	Savestates for CD games as well. Write/load every part by itself.
 	irq2Write should check for IRQ directly after.
-	Add support for multiple files for CD.
 	Add ADPCM fade, bit1 is CD/ADPCM.
+	Add support for multiple files for CD.
 	Exile needs 2kB BRAM only? Add separate save files for each (CD) game.
 	Add support for Teenokoe Memory Bank. See Ares/MesenCE.
 

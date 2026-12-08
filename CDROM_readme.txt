@@ -29,6 +29,8 @@ make sure to:
 Now you can test the .bin/.cue rip by mounting it in a virtual CD device
 and running an emulator like Ootake or Magic Engine.
 
+If you have ripped the tracks separatly you can use https://github.com/putnam/binmerge
+or https://github.com/loadwordteam/binmerge-gui/ on Windows to merge the tracks.
 
 CD-Rom/Super CD-Rom/Arcade CD-Rom games I've tested so far:
 --------------------------------------------------------------------------------
